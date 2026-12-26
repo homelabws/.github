@@ -14,5 +14,5 @@ The project was inspired by AWS (Amazon web services) platform. Let's build own 
 ## Ideoms
 
 - Build resource efficient applications for deploying on every toaster.
-- Software independent of an external network.
+- Air gapped (software independent of an external network)
 - Easy to deploy
